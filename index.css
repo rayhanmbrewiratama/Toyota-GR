@@ -1,0 +1,344 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  text-decoration: none;
+  list-style: none;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 35px 12%;
+  background: rgba(31, 25, 25, 0.703);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+.header .logo img {
+  transition: 0.3s ease;
+  width: 7rem;
+}
+
+.logo:hover img {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 25px red);
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #fff;
+  padding-bottom: 5px;
+  margin: 0 16px;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.navbar a.active {
+  color: #ff0000;
+  border-bottom: 2px solid #ff0000;
+}
+
+.navbar a:hover {
+  color: #ff0000;
+}
+
+.contact {
+  padding: 10px 28px;
+  background-color: white;
+  color: rgba(31, 25, 25, 0.703);
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-size: 16px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.contact:hover {
+  background-color: red;
+  box-shadow: 0 0 25px red;
+  color: white;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+.video-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 2;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 3;
+  text-align: center;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+.hero-content h1 span {
+  color: #ff1a1a;
+  font-weight: 800;
+  font-size: 1.2em;
+}
+
+.hero-content p {
+  margin-top: 15px;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  color: #e0e0e0;
+}
+
+.buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  background: white;
+  color: black;
+  padding: 12px 30px;
+  border-radius: 3px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+  display: inline-flex;
+  align-items: center;
+  text-transform: uppercase;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  background: #ff1a1a;
+  color: white;
+  box-shadow: 0 0 15px #ff1a1a;
+}
+.tgr-banner {
+  position: relative;
+  height: 100vh;
+  background-image: url(image/agya-gr.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+.tgr-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.9) 30%,
+    rgba(0, 0, 0, 0.1)
+  );
+  z-index: 1;
+}
+.tgr-content {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+  max-width: 800px;
+}
+.tgr-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+.tgr-content h1 span {
+  color: #ff1a1a;
+  font-weight: 800;
+  font-size: 1.2em;
+}
+.tgr-content p {
+  flex: 0 0 50%;
+  padding: 30px 40px 30px 80px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  justify-content: center;
+}
+.read-more {
+  color: #fff;
+  font-size: 0.9em;
+  font-weight: 600;
+  text-decoration: none;
+  margin-top: 10px;
+  transition: color 0.3s;
+}
+.read-more:hover {
+  color: #ff0000;
+}
+.tgr-buttons-wrapper {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  width: 90%;
+  gap: 20px;
+}
+.tgr-btn {
+  background: white;
+  color: black;
+  padding: 15px;
+  border-radius: 3px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+  text-transform: uppercase;
+  font-size: 1rem;
+}
+.tgr-btn:hover {
+  background: #ff1a1a;
+  color: white;
+  box-shadow: 0 0 15px #ff1a1a;
+}
+.btn-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+}
+.btn-content a {
+  width: 25%;
+  text-align: center;
+}
+.product-section {
+  background-color: #111;
+  padding: 80px 0;
+  color: #fff;
+  text-align: center;
+}
+.product-section.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.section-tittle {
+  font-size: 2.5em;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.section-tittle span {
+  color: #ff1a1a;
+  font-weight: 700;
+}
+.section-subtittle {
+  font-size: 1.1em;
+  color: #ccc;
+  margin-bottom: 50px;
+}
+.product-grid {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.product.card {
+  background-color: #000;
+  border: 1px solid #333;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 350px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.product.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(255, 26, 26, 0.3);
+}
+.product-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.card-content {
+  padding: 20px;
+  text-align: left;
+}
+.card-content h3 {
+  font-size: 1.5em;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 5px;
+}
+.card-content p {
+  color: #aaa;
+  margin-bottom: 15px;
+  font-size: 0.9em;
+}
+.card-link {
+  color: #ff1a1a;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.card-link:hover {
+  color: #fff;
+}
+.footer {
+  background-color: #111;
+  color: #e0e0e0;
+  padding: 10px 0;
+  font-size: 14px;
+  margin: 0;
+  position: absolute;
+  width: 100%;
+}
+.garis-pemisah {
+  border: none;
+  height: 3px;
+  width: 100%;
+  background-color: #ff1a1a;
+  margin: 20px auto;
+}
+.main-footer {
+  color: white;
+  text-align: center;
+}

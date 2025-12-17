@@ -1,0 +1,214 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  background-color: #050505;
+  color: #ffffff;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-container {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  padding: 0 40px;
+}
+
+.content-wrapper {
+  display: flex;
+  width: 100%;
+  max-width: 1400px;
+  height: 85vh;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.visual-side {
+  flex: 1.2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.car-image {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 30px 20px rgba(0, 0, 0, 0.5));
+  transition: transform 0.5s ease;
+}
+.car-image:hover {
+  transform: scale(1.02);
+}
+
+.info-side {
+  flex: 1;
+  padding-left: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+
+.header-info {
+  margin-bottom: 20px;
+}
+
+.model-name {
+  font-size: 3.5rem;
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.tagline {
+  color: #cc0000;
+  font-size: 1.2rem;
+  font-weight: 800;
+  font-style: italic;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+.description {
+  color: #bbb;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  max-width: 550px;
+  font-weight: 500;
+}
+
+/* Grid Spesifikasi */
+.specs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px 20px;
+  border-top: 2px solid #222;
+  border-bottom: 2px solid #222;
+  padding: 20px 0;
+  margin-bottom: 30px;
+}
+
+.spec-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.spec-item:not(:nth-child(3n)) {
+  border-right: 1px solid #333;
+  padding-right: 10px;
+}
+
+.spec-item:nth-child(3n) {
+  padding-left: 15px;
+}
+
+.spec-value {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #fff;
+  white-space: nowrap;
+}
+
+.spec-label {
+  font-size: 0.65rem;
+  color: #888;
+  font-weight: 700;
+  margin-top: 5px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Tombol Back */
+.btn-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  padding: 12px 35px;
+  border: 1px solid #fff;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  transition: 0.3s;
+  background: transparent;
+}
+
+.btn-back:hover {
+  background-color: #cc0000;
+  border-color: #cc0000;
+  box-shadow: 0 0 20px rgba(204, 0, 0, 0.4);
+}
+.btn-back i {
+  margin-left: 10px;
+}
+
+.footer {
+  width: 100%;
+  background-color: #111;
+  color: #e0e0e0;
+  padding: 15px 0;
+  font-size: 14px;
+  text-align: center;
+
+  border-top: 3px solid #cc0000;
+
+  margin-top: auto;
+}
+
+@media (max-width: 900px) {
+  body {
+    height: auto;
+    overflow-y: auto;
+    padding-top: 40px;
+  }
+  .product-container {
+    padding: 0 20px;
+    display: block;
+  }
+  .content-wrapper {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+  }
+  .visual-side {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+  .info-side {
+    padding-left: 0;
+    align-items: center;
+    margin-bottom: 50px;
+  }
+  .specs-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    text-align: left;
+  }
+  .spec-item:not(:nth-child(3n)) {
+    border-right: none;
+  }
+  .spec-item {
+    border-bottom: 1px solid #222;
+    padding-bottom: 10px;
+    padding-left: 0 !important;
+  }
+}

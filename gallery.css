@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  padding-top: 150px;
+  background-color: #fff;
+  min-height: 100vh;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 35px 12%;
+  background: rgba(31, 25, 25, 0.703);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+.header .logo img {
+  transition: 0.3s ease;
+  width: 7rem;
+}
+
+.logo:hover img {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 25px red);
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #fff;
+  padding-bottom: 5px;
+  margin: 0 16px;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.navbar a.active {
+  color: #ff0000;
+  border-bottom: 2px solid #ff0000;
+}
+
+.navbar a:hover {
+  color: #ff0000;
+}
+
+.contact {
+  padding: 10px 28px;
+  background-color: white;
+  color: rgba(31, 25, 25, 0.703);
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-size: 16px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.contact:hover {
+  background-color: red;
+  box-shadow: 0 0 25px red;
+  color: white;
+}
+
+.heading-gallery {
+  font-size: 32px;
+  font-weight: 800;
+  font-style: italic;
+  color: #cc0000;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  text-align: left;
+
+  scroll-margin-top: 150px;
+}
+
+#gallery {
+  padding: 0 20px 50px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-item {
+  width: 100%;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  background: #000;
+}
+
+.gallery-item img {
+  width: 100%;
+
+  height: auto;
+
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+@media (max-width: 900px) {
+  .header {
+    flex-direction: column;
+    height: auto;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  body {
+    padding-top: 180px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.footer {
+  background-color: #111;
+  color: #e0e0e0;
+  padding: 10px 0;
+  font-size: 14px;
+  margin: 0;
+  position: absolute;
+  width: 100%;
+}
+.garis-pemisah {
+  border: none;
+  height: 3px;
+  width: 100%;
+  background-color: #ff1a1a;
+  margin: 20px auto;
+}
+.main-footer {
+  color: white;
+  text-align: center;
+}
